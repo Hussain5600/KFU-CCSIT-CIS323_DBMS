@@ -65,7 +65,7 @@ This simplicity enables extremely high performance. Since there's no complex que
 
 ## Document-Based NoSQL Systems
 
-![Document store model]../(images/document_store_model.png)
+![Document store model](../images/document_store_model.png)
 
 *Figure: Document-based NoSQL model showing collections of self-describing documents with flexible structure.*
 
